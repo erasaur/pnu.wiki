@@ -1,6 +1,6 @@
 # How to become a Champion for your location #
 1. Register for a Pokemon Trainer Club account (preferably not your personal one).
-2. Register an email address for your city. A good format would be pnuYourCity@gmail.com, e.g pnuSanFrancisco@gmail.com. If an email address is already taken, adding numbers at the end, such as pnuSanFrancisco1@gmail.com is the next best option. **Note:** We currently only support gmail addresses.
+2. Register an email address for your city. See [[here|Setting-up-a-gmail-account-for-your-location]] for instructions.
 3. Clone this repo onto a server of some sort (EC2, Digital Ocean, your laptop, etc.). We've only tested on Ubuntu and Mac OS so far, although Windows should work as well.
 4. Try running `setup_prod.sh` from the root of this project to build some initial scaffolding. Most of the setup is still a work in progress, so if you get any undecipherable errors feel free to submit a Github issue and we'll take a look.
 5. Test your server is up and running by sending your location to your pnu email address (see [this page](https://pnu.space) if you're unsure how), and wait for a response (it usually takes no longer than a minute). If there is a response, send a few common Pokémon near you to see that you get notified. This may take a while if those Pokémon do not appear very often.
