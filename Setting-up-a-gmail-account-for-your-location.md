@@ -6,7 +6,8 @@ Once the account is created, a private config file will need to be created in th
     "gmail": {
         "username": "pnuYourCityHere@gmail.com",
         "password": "INSERT_YOUR_PASSWORD_HERE"
-    }
+    },
+   ...
 }
 ```
 
