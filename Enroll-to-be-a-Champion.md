@@ -1,4 +1,3 @@
-# How to become a Champion for your location #
 1. Register for a junk gmail address to use for scanning.
 2. Register an email address for your city. See [[here|Setting-up-a-gmail-account-for-your-location]] for instructions.
 3. Clone this repo onto a server of some sort (EC2, Digital Ocean, your laptop, etc.). If using Digital Ocean, you can sign up under [this link](https://m.do.co/c/c58e8437da6e) and receive $10 in free credits. This is good for 2 months if running on the $5 plan. We've only tested on Ubuntu so far, although there shouldn't be much configuration for Mac OS or Windows to work as well.
