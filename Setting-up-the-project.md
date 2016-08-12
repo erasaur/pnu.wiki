@@ -14,4 +14,5 @@ source setup_prod.sh # for production deployment (only Linux supported as of now
 ./check_status.sh # see whether redis and main app are running
 ./kill_all.sh # shut down redis and main app
 ./tail.sh # tail app logs
+./restart.sh # does a git pull --rebase and restarts redis and the python portion of the project
 ```
